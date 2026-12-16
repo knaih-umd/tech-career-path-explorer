@@ -75,10 +75,21 @@ async function saveCareer(job) {
   });
 
   if (response.ok) {
-    alert("Career saved successfully!");
+    Swal.fire({
+      title: "Career Saved!",
+      text: "Your career has been saved successfully.",
+      icon: "success",
+      confirmButtonColor: "#59358c",
+    });
+
     await getSavedCareers();
   } else {
-    alert("Unable to save career.");
+    Swal.fire({
+      title: "Error!",
+      text: "Unable to save career.",
+      icon: "error",
+      confirmButtonColor: "#59358c",
+    });
   }
 }
 
