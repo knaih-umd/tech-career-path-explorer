@@ -1,0 +1,161 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f6fc;
+    margin: 0;
+    color: #333333;
+}
+
+.header {
+    background-color: #59358c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.navigation {
+    padding: 10px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.navigation a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background-color: #f0e8fa;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    color: #59358c;
+    font-size: 36px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.button {
+    background-color: #59358c;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #45266f;
+}
+
+.categories {
+    text-align: center;
+    padding: 30px;
+}
+
+.categories h2 {
+    color: #59358c;
+}
+
+.category-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.category-card {
+    background-color: white;
+    border: 1px solid #ded3ed;
+    border-radius: 10px;
+    padding: 20px;
+    width: 180px;
+}
+
+.category-card h3 {
+    color: #59358c;
+}
+
+.footer {
+    background-color: #59358c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+.about-container {
+    background-color: white;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #ded3ed;
+}
+
+.about-container h2 {
+    color: #59358c;
+}
+
+.about-container h3 {
+    color: #59358c;
+}
+
+.about-container p {
+    line-height: 1.6;
+}
+
+.explore-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.explore-container h2 {
+    color: #59358c;
+}
+
+.explore-container form {
+    background-color: #f0e8fa;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+select {
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #59358c;
+    border-radius: 5px;
+}
+
+input[type="submit"], button {
+    background-color: #59358c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.job-card {
+    border: 1px solid #ded3ed;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.job-card h3 {
+    color: #59358c;
+}
+
+#careerChart {
+    max-width: 700px;
+    margin: 20px auto;
+}

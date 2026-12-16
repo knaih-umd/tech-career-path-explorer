@@ -1,0 +1,57 @@
+<html>
+
+<head>
+    <title>Explore Careers | Tech Career Path Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="Explore.js" defer></script>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Tech Career Path Explorer</h1>
+
+        <div class="navigation">
+            <a href="Home.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Explore.html">Explore Careers</a>
+        </div>
+    </div>
+
+    <div class="explore-container">
+        <h2>Explore Technology Careers</h2>
+
+        <p>Select an interest to discover career opportunities.</p>
+
+        <form onsubmit="searchJobs(); return false;">
+            <label for="interest">Select Your Interest:</label>
+
+            <select id="interest">
+                <option value="design">Design</option>
+                <option value="data">Data</option>
+                <option value="software">Programming</option>
+                <option value="cybersecurity">Cybersecurity</option>
+                <option value="cloud">Cloud Computing</option>
+            </select>
+
+            <input type="submit" value="Search Careers">
+        </form>
+
+        <h2>Career Opportunities</h2>
+        <div id="jobResults"></div>
+
+        <h2>Career Insights</h2>
+        <canvas id="careerChart"></canvas>
+
+        <h2>Saved Careers</h2>
+        <div id="savedCareers"></div>
+    </div>
+
+    <div class="footer">
+        <p>Tech Career Path Explorer | INST377</p>
+    </div>
+
+</body>
+
+</html>
