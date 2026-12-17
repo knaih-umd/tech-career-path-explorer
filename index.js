@@ -31,14 +31,12 @@ app.get('/api/saved-careers', async (req, res) => {
       message: 'An error occurred when attempting to retrieve your data',
     });
   } else {
-    console.log(`Recieved Data: ${JSON.stringify(data)}`);
     res.json(data);
   }
 });
 
 app.post('/api/saved-careers', async (req, res) => {
   console.log('Attempting to save career');
-  console.log(`Request: ${JSON.stringify(req.body)}`);
 
   const title = req.body.title;
   const company = req.body.company;
@@ -46,10 +44,10 @@ app.post('/api/saved-careers', async (req, res) => {
   const category = req.body.category;
   const jobUrl = req.body.job_url;
 
-if (!title) {
+if (typeof title !== 'string' || title.trim() === '' || title.length > 200) {
   res.statusCode = 400;
   res.json({
-    message: 'Job title is required',
+    message: 'A valid job title is required',
   });
   return;
 }
@@ -74,7 +72,6 @@ if (!title) {
       message: 'An error occurred when attempting to save your data',
     });
   } else {
-    console.log(`Saved Data: ${JSON.stringify(data)}`);
     res.json(data);
   }
 });
